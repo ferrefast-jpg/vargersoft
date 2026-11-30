@@ -242,6 +242,16 @@ export const industries = [
     note: ['The agent answers calls and manages appointments. It does not give medical or skin-care advice; those questions go to your staff.', 'El agente contesta llamadas y maneja citas. No da consejos médicos ni de cuidado de la piel; esas preguntas pasan a tu personal.'],
     fits: ['ai-receptionist', 'appointment-agent', 'website-assistant'],
   },
+  {
+    slug: 'restaurants', icon: 'store',
+    name: ['Restaurants and food businesses', 'Restaurantes y negocios de comida'],
+    title: ['AI Voice Receptionist for Restaurants', 'Recepcionista de IA con Voz para Restaurantes'],
+    desc: ['AI voice receptionist for restaurants: answers every call 24/7 during the rush, takes reservations and to-go order requests, answers hours, menu and location questions, in English and Spanish.', 'Recepcionista de IA con voz para restaurantes: contesta cada llamada 24/7, también en la hora pico, toma reservaciones y pedidos para llevar, y responde horario, menú y ubicación, en inglés y español.'],
+    pain: ['The phone rings hardest at lunch and dinner, exactly when the host and the kitchen are busiest. Calls go unanswered and the order or the table goes to the place down the street.', 'El teléfono suena más en la comida y la cena, justo cuando el anfitrión y la cocina están más ocupados. Las llamadas no se contestan y el pedido o la mesa se van al lugar de enfrente.'],
+    voice: ['The AI voice receptionist answers on the first ring, even during the rush and after closing. It answers hours, location, parking and menu questions with the information you approve, takes reservation requests with the name, party size, date and time, takes to-go order requests and sends your staff a summary right away, and transfers catering, large-group and complaint calls to a person. Callers who speak Spanish get answered in Spanish.', 'La recepcionista de IA con voz contesta al primer timbre, también en la hora pico y después de cerrar. Responde horario, ubicación, estacionamiento y preguntas del menú con la información que tú apruebas, toma solicitudes de reservación con nombre, número de personas, fecha y hora, toma pedidos para llevar y le manda el resumen a tu personal al momento, y transfiere a una persona las llamadas de banquetes, grupos grandes y quejas. A quienes hablan español se les contesta en español.'],
+    note: ['The agent answers calls and takes requests. It does not give allergy or dietary advice; those questions go to your staff.', 'El agente contesta llamadas y toma solicitudes. No da consejos de alergias ni de dieta; esas preguntas pasan a tu personal.'],
+    fits: ['ai-receptionist', 'website-assistant', 'appointment-agent'],
+  },
 ];
 
 export const templates = [
