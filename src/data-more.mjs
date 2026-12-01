@@ -252,6 +252,16 @@ export const industries = [
     note: ['The agent answers calls and takes requests. It does not give allergy or dietary advice; those questions go to your staff.', 'El agente contesta llamadas y toma solicitudes. No da consejos de alergias ni de dieta; esas preguntas pasan a tu personal.'],
     fits: ['ai-receptionist', 'website-assistant', 'appointment-agent'],
   },
+  {
+    slug: 'veterinary-clinics', icon: 'calendar',
+    name: ['Veterinary clinics and animal hospitals', 'Veterinarias y hospitales de mascotas'],
+    title: ['AI Voice Receptionist for Veterinary Clinics', 'Recepcionista de IA con Voz para Veterinarias'],
+    desc: ['AI voice receptionist for veterinary clinics and animal hospitals: answers every call 24/7 while your team is with patients, books and reschedules appointments, takes refill and boarding requests and transfers urgent calls, in English and Spanish.', 'Recepcionista de IA con voz para veterinarias y hospitales de mascotas: contesta cada llamada 24/7 mientras tu equipo atiende pacientes, agenda y reagenda citas, toma solicitudes de medicamento y hospedaje, y transfiere las llamadas urgentes, en inglés y español.'],
+    pain: ['The front desk is checking pets in, taking payments and calming owners in the lobby when the phone rings. Calls go to voicemail and the owner books with the next clinic.', 'La recepción está registrando mascotas, cobrando y atendiendo dueños en la sala cuando suena el teléfono. Las llamadas se van al buzón y el dueño agenda con la siguiente veterinaria.'],
+    voice: ['The AI voice receptionist answers on the first ring, including evenings and weekends. It asks the owner\'s name, the pet\'s name and species and the reason for the visit, books vaccines, checkups and follow-ups on your calendar, confirms and reschedules existing appointments, takes refill, grooming and boarding requests, answers hours and location questions with the information you approve, and sends your team a summary of every call. Calls that sound urgent are transferred to a person or to the emergency number you choose. Callers who speak Spanish get answered in Spanish.', 'La recepcionista de IA con voz contesta al primer timbre, también en las tardes y los fines de semana. Pregunta el nombre del dueño, el nombre y la especie de la mascota y el motivo de la visita; agenda vacunas, chequeos y seguimientos en tu calendario; confirma y reagenda las citas existentes; toma solicitudes de medicamento, estética y hospedaje; responde horario y ubicación con la información que tú apruebas, y le manda a tu equipo un resumen de cada llamada. Las llamadas que suenan urgentes se transfieren a una persona o al número de emergencias que tú elijas. A quienes hablan español se les contesta en español.'],
+    note: ['The agent answers calls, books appointments and takes requests. It does not diagnose or give medical advice about pets; those questions go to your veterinarians.', 'El agente contesta llamadas, agenda citas y toma solicitudes. No diagnostica ni da consejos médicos sobre mascotas; esas preguntas pasan a tus veterinarios.'],
+    fits: ['ai-receptionist', 'appointment-agent', 'website-assistant'],
+  },
 ];
 
 export const templates = [
