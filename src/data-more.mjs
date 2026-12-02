@@ -262,6 +262,16 @@ export const industries = [
     note: ['The agent answers calls, books appointments and takes requests. It does not diagnose or give medical advice about pets; those questions go to your veterinarians.', 'El agente contesta llamadas, agenda citas y toma solicitudes. No diagnostica ni da consejos médicos sobre mascotas; esas preguntas pasan a tus veterinarios.'],
     fits: ['ai-receptionist', 'appointment-agent', 'website-assistant'],
   },
+  {
+    slug: 'insurance-agencies', icon: 'phone',
+    name: ['Insurance agencies', 'Agencias de seguros'],
+    title: ['AI Voice Receptionist for Insurance Agencies', 'Recepcionista de IA con Voz para Agencias de Seguros'],
+    desc: ['AI voice receptionist for insurance agencies: answers every call 24/7, takes quote requests for auto, home and business policies, routes claims and policy-service calls and books appointments, in English and Spanish.', 'Recepcionista de IA con voz para agencias de seguros: contesta cada llamada 24/7, toma solicitudes de cotización de seguros de auto, casa y negocio, canaliza las llamadas de siniestros y servicio de pólizas y agenda citas, en inglés y español.'],
+    pain: ['Agents are on the phone with one client when the next one calls for a quote. The caller hangs up and gets a quote from the next agency on the list.', 'Los agentes están al teléfono con un cliente cuando el siguiente llama para cotizar. Quien llama cuelga y cotiza con la siguiente agencia de la lista.'],
+    voice: ['The AI voice receptionist answers on the first ring, including evenings and weekends. It sorts each call (new quote, policy change, payment, claim, certificate request), takes the caller\'s name, contact details and the basics of what they want to insure, books a call or appointment with an agent on your calendar, and sends your team a summary right away. Claim calls and anything urgent are transferred to a person or to the number you choose. Callers who speak Spanish get answered in Spanish.', 'La recepcionista de IA con voz contesta al primer timbre, también en las tardes y los fines de semana. Clasifica cada llamada (cotización nueva, cambio de póliza, pago, siniestro, solicitud de certificado), toma el nombre, los datos de contacto y lo básico de lo que se quiere asegurar, agenda una llamada o cita con un agente en tu calendario y le manda el resumen a tu equipo al momento. Las llamadas de siniestros y lo urgente se transfieren a una persona o al número que tú elijas. A quienes hablan español se les contesta en español.'],
+    note: ['The agent answers calls, takes information and books appointments. It does not quote prices, bind coverage or give insurance advice; those stay with your licensed agents.', 'El agente contesta llamadas, toma datos y agenda citas. No da precios, no emite coberturas ni da asesoría de seguros; eso queda con tus agentes con licencia.'],
+    fits: ['ai-receptionist', 'appointment-agent', 'quote-follow-up-agent', 'website-assistant'],
+  },
 ];
 
 export const templates = [
