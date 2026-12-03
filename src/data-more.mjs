@@ -272,6 +272,16 @@ export const industries = [
     note: ['The agent answers calls, takes information and books appointments. It does not quote prices, bind coverage or give insurance advice; those stay with your licensed agents.', 'El agente contesta llamadas, toma datos y agenda citas. No da precios, no emite coberturas ni da asesoría de seguros; eso queda con tus agentes con licencia.'],
     fits: ['ai-receptionist', 'appointment-agent', 'quote-follow-up-agent', 'website-assistant'],
   },
+  {
+    slug: 'landscaping', icon: 'truck',
+    name: ['Landscaping and lawn care companies', 'Empresas de jardinería y paisajismo'],
+    title: ['AI Voice Receptionist for Landscaping Companies', 'Recepcionista de IA con Voz para Empresas de Jardinería y Paisajismo'],
+    desc: ['AI voice receptionist for landscaping and lawn care companies: answers every call 24/7 while your crews are in the field, takes estimate requests, books site visits and handles schedule changes, in English and Spanish.', 'Recepcionista de IA con voz para empresas de jardinería y paisajismo: contesta cada llamada 24/7 mientras tus cuadrillas están en campo, toma solicitudes de presupuesto, agenda visitas al terreno y maneja cambios de servicio, en inglés y español.'],
+    pain: ['The owner and the crews are on a mower or behind a trailer all day. A homeowner calls for an estimate, nobody answers, and the job goes to the next company that picks up.', 'El dueño y las cuadrillas pasan el día en la podadora o manejando con el remolque. Un cliente llama para pedir presupuesto, nadie contesta y el trabajo se va con la siguiente empresa que sí contesta.'],
+    voice: ['The AI voice receptionist answers on the first ring, including early mornings, evenings and weekends. It asks what the caller needs (weekly mowing, cleanup, planting, irrigation, hardscape or tree work), the property address and how to reach them, books an estimate or site visit on your calendar, takes skip, reschedule and cancellation requests from current customers, answers service-area and hours questions with the information you approve, and sends you a summary of every call right away. Callers who speak Spanish get answered in Spanish.', 'La recepcionista de IA con voz contesta al primer timbre, también temprano, en las tardes y los fines de semana. Pregunta qué necesita quien llama (corte semanal, limpieza, plantación, riego, obra de piedra o trabajo de árboles), la dirección de la propiedad y cómo contactarlo; agenda el presupuesto o la visita al terreno en tu calendario; toma de tus clientes actuales las solicitudes de saltar, mover o cancelar un servicio; responde zona de servicio y horario con la información que tú apruebas, y te manda el resumen de cada llamada al momento. A quienes hablan español se les contesta en español.'],
+    note: ['The agent answers calls, takes requests and books estimates. It does not quote prices; your team sets the price after seeing the property.', 'El agente contesta llamadas, toma solicitudes y agenda presupuestos. No da precios; tu equipo pone el precio después de ver la propiedad.'],
+    fits: ['ai-receptionist', 'appointment-agent', 'quote-follow-up-agent', 'website-assistant'],
+  },
 ];
 
 export const templates = [
