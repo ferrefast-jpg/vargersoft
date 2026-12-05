@@ -282,6 +282,16 @@ export const industries = [
     note: ['The agent answers calls, takes requests and books estimates. It does not quote prices; your team sets the price after seeing the property.', 'El agente contesta llamadas, toma solicitudes y agenda presupuestos. No da precios; tu equipo pone el precio después de ver la propiedad.'],
     fits: ['ai-receptionist', 'appointment-agent', 'quote-follow-up-agent', 'website-assistant'],
   },
+  {
+    slug: 'cleaning-services', icon: 'calendar',
+    name: ['Commercial and residential cleaning companies', 'Empresas de limpieza comercial y residencial'],
+    title: ['AI Voice Receptionist for Cleaning Companies', 'Recepcionista de IA con Voz para Empresas de Limpieza'],
+    desc: ['AI voice receptionist for commercial and residential cleaning companies: answers every call 24/7 while your teams are on jobs, takes estimate requests, books walkthroughs and handles schedule changes, in English and Spanish.', 'Recepcionista de IA con voz para empresas de limpieza comercial y residencial: contesta cada llamada 24/7 mientras tus equipos están en servicio, toma solicitudes de presupuesto, agenda visitas y maneja cambios de horario, en inglés y español.'],
+    pain: ['The owner is supervising a crew or cleaning an office when the phone rings. A new client calls for an estimate, nobody answers, and they book the next company on the list.', 'El dueño está supervisando a un equipo o limpiando una oficina cuando suena el teléfono. Un cliente nuevo llama para pedir presupuesto, nadie contesta y contrata a la siguiente empresa de la lista.'],
+    voice: ['The AI voice receptionist answers on the first ring, including evenings and weekends. It asks whether the caller needs home or commercial cleaning, the type of service (recurring, deep clean, move-in or move-out, post-construction, office or janitorial), the address, approximate size and how to reach them; books an estimate or walkthrough on your calendar; takes reschedule, skip and cancellation requests from current clients; answers service-area and hours questions with the information you approve, and sends you a summary of every call right away. Callers who speak Spanish get answered in Spanish.', 'La recepcionista de IA con voz contesta al primer timbre, también en las tardes y los fines de semana. Pregunta si quien llama necesita limpieza de casa o comercial, el tipo de servicio (recurrente, limpieza profunda, mudanza de entrada o salida, fin de obra, oficinas o mantenimiento), la dirección, el tamaño aproximado y cómo contactarlo; agenda el presupuesto o la visita en tu calendario; toma de tus clientes actuales las solicitudes de mover, saltar o cancelar un servicio; responde zona de servicio y horario con la información que tú apruebas, y te manda el resumen de cada llamada al momento. A quienes hablan español se les contesta en español.'],
+    note: ['The agent answers calls, takes requests and books estimates. It does not quote prices; your team sets the price after the walkthrough.', 'El agente contesta llamadas, toma solicitudes y agenda presupuestos. No da precios; tu equipo pone el precio después de la visita.'],
+    fits: ['ai-receptionist', 'appointment-agent', 'quote-follow-up-agent', 'website-assistant'],
+  },
 ];
 
 export const templates = [
