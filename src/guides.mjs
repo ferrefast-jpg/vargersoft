@@ -114,6 +114,40 @@ export const guides = [
     related: ['ai-receptionist', 'appointment-agent'],
   },
   {
+    slug: 'virtual-receptionist-vs-ai-receptionist', icon: 'scale',
+    title: ['Virtual receptionist vs. AI receptionist: what is the difference?', 'Recepcionista virtual con IA: ¿qué es y en qué se diferencia de una virtual humana?'],
+    desc: ['A virtual receptionist is a person who answers remotely; an AI phone receptionist is a voice agent that answers every call itself. Hours, languages and when each fits.', 'Una recepcionista virtual con IA es un agente de voz que contesta cada llamada; una virtual humana es una persona a distancia. Horario, idiomas y cuándo conviene cada una.'],
+    answer: ['A virtual receptionist is a real person who answers your calls from a remote office, usually shared with other businesses. An AI receptionist, also called a virtual receptionist with AI or an AI phone receptionist, is a voice agent that answers every call itself, at any hour, with your approved information. The AI handles routine calls at once and in English or Spanish; a human virtual receptionist is better when most calls need human judgment.', 'Una recepcionista virtual con IA es un agente de voz con inteligencia artificial que contesta cada llamada de tu negocio por sí mismo, a cualquier hora, con tu información aprobada. Una recepcionista virtual humana es una persona que contesta tus llamadas desde una oficina remota, casi siempre compartida con otros negocios. La IA resuelve al momento las llamadas de rutina, en inglés o en español; la persona conviene cuando la mayoría de las llamadas necesitan criterio humano.'],
+    table: {
+      head: [['', ''], ['AI receptionist', 'Recepcionista virtual con IA'], ['Human virtual receptionist', 'Recepcionista virtual humana']],
+      rows: [
+        [['Who answers', 'Quién contesta'], ['A voice agent trained on your business', 'Un agente de voz entrenado con tu negocio'], ['A remote person, often shared with other clients', 'Una persona a distancia, a menudo compartida con otros clientes']],
+        [['Hours', 'Horario'], ['Every hour, every day', 'Todas las horas, todos los días'], ['Depends on the plan', 'Depende del plan']],
+        [['Several calls at once', 'Varias llamadas a la vez'], ['Yes', 'Sí'], ['Depends on staffing', 'Depende del personal']],
+        [['English and Spanish', 'Inglés y español'], ['On every call', 'En cada llamada'], ['Depends on who is on shift', 'Depende de quién esté en turno']],
+        [['Books on your calendar', 'Agenda en tu calendario'], ['Yes', 'Sí'], ['Often', 'Con frecuencia']],
+        [['Sensitive or unusual calls', 'Llamadas delicadas o inusuales'], ['Transfers to a person', 'Transfiere a una persona'], ['Handles them with judgment', 'Las atiende con criterio']],
+      ],
+    },
+    sections: [
+      { h: ['Why the names get mixed up', '¿Por qué se confunden los nombres?'], p: [['"Virtual receptionist" first meant a person working remotely. Now many providers use it for AI voice agents too. Before you buy, ask a simple question: will a person or an AI pick up the call?', '"Recepcionista virtual" primero significaba una persona que trabaja a distancia. Hoy muchos proveedores también lo usan para agentes de voz con IA. Antes de contratar, haz una pregunta simple: ¿contestará una persona o una IA?']] },
+      { h: ['When a virtual receptionist with AI fits', '¿Cuándo conviene una recepcionista virtual con IA?'], list: [
+        ['You miss calls while you work in the field or with customers.', 'Pierdes llamadas mientras trabajas en campo o con clientes.'],
+        ['Most calls are routine: hours, services, appointments and messages.', 'La mayoría de las llamadas son de rutina: horario, servicios, citas y recados.'],
+        ['You get calls in English and Spanish and want both answered the same way.', 'Recibes llamadas en inglés y en español y quieres atender las dos igual.'],
+        ['Calls come at night, on weekends or several at the same time.', 'Las llamadas llegan de noche, en fin de semana o varias al mismo tiempo.'],
+      ] },
+      { h: ['When a person is the better choice', '¿Cuándo conviene más una persona?'], p: [['When most calls are emotional, complex or negotiated, a person should answer. Many businesses use both: the AI receptionist takes the routine calls and transfers the rest to their own staff.', 'Cuando la mayoría de las llamadas son emocionales, complejas o de negociación, debe contestar una persona. Muchos negocios usan las dos: la recepcionista con IA toma las llamadas de rutina y transfiere el resto a su propio personal.']] },
+      { h: ['Questions to ask any provider', '¿Qué preguntarle a cualquier proveedor?'], list: [
+        ['Will a person or an AI answer my calls?', '¿Contestará mis llamadas una persona o una IA?'],
+        ['Does it answer only with information I approved?', '¿Responde solo con información que yo aprobé?'],
+        ['Does it speak Spanish natively, at every hour?', '¿Habla español de verdad, a toda hora?'],
+        ['Can it transfer to my team, and do I get a summary of every call?', '¿Puede transferir a mi equipo, y recibo un resumen de cada llamada?'],
+      ] },
+    ],
+    related: ['ai-receptionist', 'appointment-agent'],
+  },
+  {
     slug: 'answer-business-calls-in-english-and-spanish', icon: 'globe',
     title: ['How to answer business calls in English and Spanish without hiring', '¿Cómo contestar llamadas de negocio en inglés y español sin contratar?'],
     desc: ['Four ways a small business can answer callers in English and Spanish, from a phone menu to an AI receptionist that detects the language on its own.', 'Cuatro formas en que un negocio pequeño puede atender llamadas en inglés y español, desde un menú telefónico hasta una recepcionista con IA que detecta el idioma sola.'],

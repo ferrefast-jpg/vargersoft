@@ -6,7 +6,7 @@ export const site = {
   email: 'sales@vargersoft.com',
   place: 'Conroe, Texas',
   tagline: ['Smart software. Real business.', 'Software inteligente. Negocio real.'],
-  updated: '2026-12-04',
+  updated: '2026-12-05',
 };
 
 export const nav = [
