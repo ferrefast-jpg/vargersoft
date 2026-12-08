@@ -292,6 +292,16 @@ export const industries = [
     note: ['The agent answers calls, takes requests and books estimates. It does not quote prices; your team sets the price after the walkthrough.', 'El agente contesta llamadas, toma solicitudes y agenda presupuestos. No da precios; tu equipo pone el precio después de la visita.'],
     fits: ['ai-receptionist', 'appointment-agent', 'quote-follow-up-agent', 'website-assistant'],
   },
+  {
+    slug: 'moving-companies', icon: 'truck',
+    name: ['Moving companies', 'Empresas de mudanzas'],
+    title: ['AI Voice Receptionist for Moving Companies', 'Recepcionista de IA con Voz para Empresas de Mudanzas'],
+    desc: ['AI voice receptionist for moving companies: answers every call 24/7 while your crews are loading trucks, takes move details, books estimates and handles date changes, in English and Spanish.', 'Recepcionista de IA con voz para empresas de mudanzas: contesta cada llamada 24/7 mientras tus equipos cargan camiones, toma los datos de la mudanza, agenda presupuestos y maneja cambios de fecha, en inglés y español.'],
+    pain: ['People shopping for a mover call several companies the same day. Your crews are carrying furniture and the office line rings out, so the caller books with whoever answers first.', 'Quien busca mudanza llama a varias empresas el mismo día. Tus equipos están cargando muebles, nadie contesta en la oficina y el cliente contrata a la primera empresa que sí contesta.'],
+    voice: ['The AI voice receptionist answers on the first ring, including evenings and weekends, when most people plan a move. It asks for the move date, pickup and delivery addresses, home or office size, stairs or elevator, packing and storage needs and how to reach the caller; books an in-home or video estimate on your calendar; takes date changes and questions from booked customers; answers service-area and hours questions with the information you approve, and sends you a summary of every call right away. Callers on move day who need the crew are transferred to a person or to the number you choose. Callers who speak Spanish get answered in Spanish.', 'La recepcionista de IA con voz contesta al primer timbre, también en las tardes y los fines de semana, cuando la mayoría planea su mudanza. Pregunta la fecha, las direcciones de origen y destino, el tamaño de la casa u oficina, si hay escaleras o elevador, si necesita empaque o almacenaje y cómo contactar a quien llama; agenda el presupuesto en casa o por video en tu calendario; toma cambios de fecha y dudas de clientes ya confirmados; responde zona de servicio y horario con la información que tú apruebas, y te manda el resumen de cada llamada al momento. Las llamadas del día de la mudanza que necesitan al equipo se transfieren a una persona o al número que tú elijas. A quienes hablan español se les contesta en español.'],
+    note: ['The agent answers calls, takes move details and books estimates. It does not quote prices or confirm coverage; your team sets the price and terms after the estimate.', 'El agente contesta llamadas, toma los datos de la mudanza y agenda presupuestos. No da precios ni confirma coberturas; tu equipo pone el precio y las condiciones después del presupuesto.'],
+    fits: ['ai-receptionist', 'appointment-agent', 'quote-follow-up-agent', 'website-assistant'],
+  },
 ];
 
 export const templates = [
