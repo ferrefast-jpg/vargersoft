@@ -493,6 +493,54 @@ Can it transfer to my team, and do I get a summary of every call?
 
 ---
 
+# AI phone answering service: how it works and how to choose one
+
+URL: https://www.vargersoft.com/resources/ai-phone-answering-service/
+
+An AI phone answering service is a voice agent that picks up your business calls when you cannot, or picks up all of them. It answers common questions with information you approved, books appointments, takes messages, transfers the calls that need a person and sends you a written summary. It does the job of a call center or answering service, but the one who answers is an AI voice receptionist trained on your business. The VARGERSOFT AI Voice Receptionist costs $1,950 to set up and $349 a month with 500 minutes included.
+
+How does AI phone answering work?
+
+You choose when it answers: every call, only after hours, or only when nobody picks up.
+
+The call is forwarded from the number your customers already know, or comes in on a new one.
+
+The agent greets with your business name and understands what the caller says in normal words.
+
+It answers, books, takes the message or transfers, following the rules you set.
+
+You get a summary by email: who called, what they needed and what was agreed.
+
+Is an AI answering service the same as an AI receptionist?
+
+Almost. "Answering service" usually means covering the calls you miss. "AI voice receptionist" means running the front desk on the phone: answering, booking, confirming and routing. A good AI voice receptionist does both, so you can start with after-hours calls and later let it take every call.
+
+AI answering service for law firms, contractors and clinics
+
+Law firms: takes the intake details of a new case and books the consultation. It never gives legal advice.
+
+Contractors and home services: gets the address, the problem and the best time for the visit while the crew works.
+
+Dental and medical offices: books and moves appointments while the front desk is with a patient. It never gives medical advice.
+
+What to check before you choose one
+
+Call a live demo and interrupt it. Does it keep up like a person would?
+
+Does it say "I will have someone call you back" when it does not know, instead of making up an answer?
+
+Can you keep your current phone number?
+
+How many minutes are included, and what does each extra minute cost?
+
+Which calls go to a person right away, and to which number?
+
+When it is not the right choice
+
+If most of your calls are emergencies, complaints or long negotiations, a person should answer first. Use the AI for the routine calls around them, and have it transfer the rest to your team.
+
+---
+
 # How to answer business calls in English and Spanish without hiring
 
 URL: https://www.vargersoft.com/resources/answer-business-calls-in-english-and-spanish/
