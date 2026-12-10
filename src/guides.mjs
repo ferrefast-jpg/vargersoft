@@ -23,6 +23,7 @@ export const guides = [
       ] },
     ],
     related: ['ai-receptionist', 'appointment-agent'],
+    more: ['ai-phone-answering-service', 'what-can-an-ai-receptionist-do', 'ai-receptionist-cost-small-business', 'virtual-receptionist-vs-ai-receptionist'],
   },
   {
     slug: 'website-ai-chatbot-cost', icon: 'chat',
@@ -68,6 +69,7 @@ export const guides = [
       ] },
     ],
     related: ['ai-receptionist', 'appointment-agent'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'ai-receptionist-vs-answering-service-vs-hiring', 'what-can-an-ai-receptionist-do'],
   },
   {
     slug: 'ai-receptionist-vs-answering-service-vs-hiring', icon: 'scale',
@@ -90,6 +92,7 @@ export const guides = [
       { h: ['A simple way to decide', 'Una forma simple de decidir'], p: [['Write down the last twenty calls and mark each one as routine or not. If fifteen or more are routine, an AI receptionist will carry most of the load and your staff keep the rest.', 'Anota las últimas veinte llamadas y marca cada una como de rutina o no. Si quince o más son de rutina, una recepcionista con IA cargará la mayor parte y tu personal se queda con el resto.']] },
     ],
     related: ['ai-receptionist'],
+    more: ['ai-phone-answering-service', 'what-is-an-ai-voice-receptionist', 'virtual-receptionist-vs-ai-receptionist', 'ai-receptionist-cost-small-business'],
   },
   {
     slug: 'what-can-an-ai-receptionist-do', icon: 'phone',
@@ -112,6 +115,7 @@ export const guides = [
       { h: ['AI receptionist, voicemail or phone menu?', '¿Recepcionista IA, buzón de voz o menú telefónico?'], p: [['Voicemail and phone menus wait for the caller to do the work. An AI receptionist holds a conversation, solves the routine request on the spot and hands you the rest already organized.', 'El buzón de voz y el menú telefónico esperan a que el cliente haga el trabajo. Una recepcionista IA sostiene una conversación, resuelve en ese momento la petición de rutina y te entrega el resto ya organizado.']] },
     ],
     related: ['ai-receptionist', 'appointment-agent'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'ai-receptionist-cost-small-business', 'answer-business-calls-in-english-and-spanish'],
   },
   {
     slug: 'virtual-receptionist-vs-ai-receptionist', icon: 'scale',
@@ -146,6 +150,49 @@ export const guides = [
       ] },
     ],
     related: ['ai-receptionist', 'appointment-agent'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'ai-receptionist-vs-answering-service-vs-hiring', 'ai-receptionist-cost-small-business'],
+  },
+  {
+    slug: 'ai-phone-answering-service', icon: 'phone',
+    title: ['AI phone answering service: how it works and how to choose one', 'Servicio de contestación de llamadas con IA: cómo funciona y cómo elegirlo'],
+    desc: ['An AI phone answering service picks up every business call with a voice agent, books appointments and takes messages. How it works and what to check.', 'Un servicio de contestación con IA atiende cada llamada de tu negocio con un agente de voz: responde, agenda y toma recados. Cómo funciona y qué revisar.'],
+    answer: ['An AI phone answering service is a voice agent that picks up your business calls when you cannot, or picks up all of them. It answers common questions with information you approved, books appointments, takes messages, transfers the calls that need a person and sends you a written summary. It does the job of a call center or answering service, but the one who answers is an AI voice receptionist trained on your business. The VARGERSOFT AI Voice Receptionist costs $1,950 to set up and $349 a month with 500 minutes included.', 'Un servicio de contestación de llamadas con IA es un agente de voz que contesta las llamadas de tu negocio cuando tú no puedes, o todas. Responde preguntas frecuentes con la información que aprobaste, agenda citas, toma recados, transfiere las llamadas que necesitan a una persona y te manda un resumen escrito. Hace el trabajo de una contestadora o de un centro de llamadas, pero quien contesta es una recepcionista de IA con voz entrenada con tu negocio. La Recepcionista de IA con Voz de VARGERSOFT cuesta $1,950 de instalación y $349 al mes con 500 minutos incluidos.'],
+    table: {
+      head: [['', ''], ['AI phone answering service', 'Servicio de contestación con IA'], ['Voicemail', 'Buzón de voz'], ['Live answering service', 'Servicio con operadoras']],
+      rows: [
+        [['Who answers', 'Quién contesta'], ['A voice agent trained on your business', 'Un agente de voz entrenado con tu negocio'], ['A recording', 'Una grabación'], ['A person, often shared with other clients', 'Una persona, a menudo compartida con otros clientes']],
+        [['Answers questions', 'Responde preguntas'], ['Yes, with information you approved', 'Sí, con la información que aprobaste'], ['No', 'No'], ['Depends on the script', 'Depende del guion']],
+        [['Books on your calendar', 'Agenda en tu calendario'], ['Yes', 'Sí'], ['No', 'No'], ['Sometimes', 'A veces']],
+        [['Several calls at once', 'Varias llamadas a la vez'], ['Yes', 'Sí'], ['Yes, as recordings', 'Sí, como grabaciones'], ['Depends on staffing', 'Depende del personal']],
+        [['English and Spanish', 'Inglés y español'], ['On every call', 'En cada llamada'], ['Only what you recorded', 'Solo lo que grabaste'], ['Depends on who is on shift', 'Depende de quién esté en turno']],
+        [['What you receive', 'Qué recibes tú'], ['A written summary of every call', 'Un resumen escrito de cada llamada'], ['An audio message, if the caller leaves one', 'Un audio, si la persona deja recado'], ['A message', 'Un recado']],
+      ],
+    },
+    sections: [
+      { h: ['How does AI phone answering work?', '¿Cómo funciona la contestación de llamadas con IA?'], list: [
+        ['You choose when it answers: every call, only after hours, or only when nobody picks up.', 'Tú eliges cuándo contesta: todas las llamadas, solo fuera de horario o solo cuando nadie levanta el teléfono.'],
+        ['The call is forwarded from the number your customers already know, or comes in on a new one.', 'La llamada se desvía desde el número que tus clientes ya conocen, o entra por uno nuevo.'],
+        ['The agent greets with your business name and understands what the caller says in normal words.', 'El agente saluda con el nombre de tu negocio y entiende lo que dice la persona con sus propias palabras.'],
+        ['It answers, books, takes the message or transfers, following the rules you set.', 'Responde, agenda, toma el recado o transfiere, según las reglas que tú pusiste.'],
+        ['You get a summary by email: who called, what they needed and what was agreed.', 'Recibes un resumen por correo: quién llamó, qué necesitaba y en qué quedaron.'],
+      ] },
+      { h: ['Is an AI answering service the same as an AI receptionist?', '¿Es lo mismo que una recepcionista de IA?'], p: [['Almost. "Answering service" usually means covering the calls you miss. "AI voice receptionist" means running the front desk on the phone: answering, booking, confirming and routing. A good AI voice receptionist does both, so you can start with after-hours calls and later let it take every call.', 'Casi. "Servicio de contestación" suele significar cubrir las llamadas que pierdes. "Recepcionista de IA con voz" significa llevar la recepción por teléfono: contestar, agendar, confirmar y canalizar. Una buena recepcionista de IA con voz hace las dos cosas: puedes empezar con las llamadas fuera de horario y después dejarle todas.']] },
+      { h: ['AI answering service for law firms, contractors and clinics', 'Contestación con IA para despachos, contratistas y clínicas'], list: [
+        ['Law firms: takes the intake details of a new case and books the consultation. It never gives legal advice.', 'Despachos de abogados: toma los datos de un caso nuevo y agenda la consulta. Nunca da asesoría legal.'],
+        ['Contractors and home services: gets the address, the problem and the best time for the visit while the crew works.', 'Contratistas y servicios del hogar: toma la dirección, el problema y la mejor hora para la visita mientras la cuadrilla trabaja.'],
+        ['Dental and medical offices: books and moves appointments while the front desk is with a patient. It never gives medical advice.', 'Consultorios dentales y médicos: agenda y mueve citas mientras la recepción está con un paciente. Nunca da consejo médico.'],
+      ] },
+      { h: ['What to check before you choose one', 'Qué revisar antes de elegir uno'], list: [
+        ['Call a live demo and interrupt it. Does it keep up like a person would?', 'Llama a una demostración e interrúmpela. ¿Te sigue como lo haría una persona?'],
+        ['Does it say "I will have someone call you back" when it does not know, instead of making up an answer?', '¿Dice "le pido a alguien que le llame" cuando no sabe, en lugar de inventar una respuesta?'],
+        ['Can you keep your current phone number?', '¿Puedes conservar tu número de teléfono actual?'],
+        ['How many minutes are included, and what does each extra minute cost?', '¿Cuántos minutos incluye, y cuánto cuesta cada minuto extra?'],
+        ['Which calls go to a person right away, and to which number?', '¿Qué llamadas pasan de inmediato a una persona, y a qué número?'],
+      ] },
+      { h: ['When it is not the right choice', '¿Cuándo no es la mejor opción?'], p: [['If most of your calls are emergencies, complaints or long negotiations, a person should answer first. Use the AI for the routine calls around them, and have it transfer the rest to your team.', 'Si la mayoría de tus llamadas son emergencias, quejas o negociaciones largas, primero debe contestar una persona. Usa la IA para las llamadas de rutina y que transfiera el resto a tu equipo.']] },
+    ],
+    related: ['ai-receptionist', 'appointment-agent'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-receptionist-cost-small-business', 'virtual-receptionist-vs-ai-receptionist', 'ai-receptionist-vs-answering-service-vs-hiring'],
   },
   {
     slug: 'answer-business-calls-in-english-and-spanish', icon: 'globe',
@@ -164,6 +211,7 @@ export const guides = [
       ] },
     ],
     related: ['ai-receptionist', 'website-assistant'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'what-can-an-ai-receptionist-do', 'ai-receptionist-cost-small-business'],
   },
   {
     slug: 'seo-vs-aeo-vs-geo', icon: 'layers',
