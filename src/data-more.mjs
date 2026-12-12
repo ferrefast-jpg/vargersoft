@@ -2,6 +2,12 @@
 
 export const apps = [
   {
+    slug: 'stockflix', name: 'Stockflix', icon: 'stockflix-icon.webp', thumb: 'stockflix-thumb.webp',
+    site: 'https://stockflix.app', status: 'web',
+    desc: ['Cloud inventory and point of sale for small shops: add your products, sell in two taps and see what is running low. In English and Spanish.', 'Inventario y punto de venta en la nube para negocios pequeños: das de alta tus productos, vendes en dos toques y ves qué se está acabando. En español e inglés.'],
+    who: ['Small shops, boutiques, hardware and convenience stores', 'Tiendas, boutiques, ferreterías y abarrotes'],
+  },
+  {
     slug: 'derate', name: 'DERATE', icon: 'derate-icon.webp', thumb: 'derate-thumb.webp',
     site: 'https://www.derate.app', appstore: 'https://apps.apple.com/app/id6804848638',
     status: 'appstore',
