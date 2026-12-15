@@ -309,7 +309,7 @@ ${spotlight(c, true)}
   <div class="rail" tabindex="0" aria-label="${esc(t(home.workTitle))}">${feat.map(f => workItem(f.it, f.kind, c)).join('')}</div>
   <div class="wrap center"><a class="btn ghost" href="${L('/work/')}">${esc(t(home.workCta))} ${icon('arrow', 'ico sm')}</a></div></section>
 <section class="sec alt" id="apps"><div class="wrap">${head(c, t(home.appsEyebrow), t(home.appsTitle), t(home.appsText), 'h2')}
-  <div class="grid g4 apps-grid">${apps.map(a => appCard(a, c)).join('')}</div></div></section>
+  <div class="grid g4 apps-grid">${apps.filter(a => a.status !== 'waitlist').slice(0, 8).map(a => appCard(a, c)).join('')}</div></div></section>
 <section class="sec" id="why"><div class="wrap">${head(c, t(home.whyEyebrow), t(home.whyTitle), '', 'h2')}
   <div class="grid g4">${home.why.map(w => `<div class="card flat"><span class="svc-ico">${icon(w.icon)}</span><h3>${esc(t(w.title))}</h3><p>${esc(t(w.text))}</p></div>`).join('')}</div></div></section>
 <section class="sec alt" id="track"><div class="wrap two"><div>${head(c, t(home.trackEyebrow), t(home.trackTitle), '', 'h2')}<p>${esc(t(home.trackText))}</p><a class="more" href="${L('/about/')}">${t(['About VARGERSOFT', 'Acerca de VARGERSOFT'])} ${icon('arrow', 'ico sm')}</a></div>
@@ -387,7 +387,7 @@ ${s.slug === 'ai-receptionist' ? spotlight(c, false) + installGuide(c) : ''}
 function pageApps(c) {
   const { t, L } = c;
   const title = t(['Apps Built by VARGERSOFT', 'Apps Hechas por VARGERSOFT']);
-  const desc = t(['Eight apps designed, built and run by VARGERSOFT: DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee and BajaBill.', 'Ocho apps diseñadas, construidas y operadas por VARGERSOFT: DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee y BajaBill.']);
+  const desc = t(['Nine apps designed, built and run by VARGERSOFT: Stockflix, DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee and BajaBill.', 'Nueve apps diseñadas, construidas y operadas por VARGERSOFT: Stockflix, DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee y BajaBill.']);
   const cr = crumbs([['Apps', L('/apps/')]], c);
   const body = `<section class="sec page-head"><div class="wrap">${cr.html}${head(c, t(home.appsEyebrow), t(['Apps built by VARGERSOFT', 'Apps hechas por VARGERSOFT']), t(home.appsText))}${dock(c)}</div></section>
 <section class="sec"><div class="wrap"><div class="grid g3 apps-grid">${apps.map(a => appCard(a, c)).join('')}</div></div></section>
