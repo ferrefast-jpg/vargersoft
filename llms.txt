@@ -30,6 +30,7 @@ Prices in USD. AI agents are set up in 7 business days and billed month to month
 
 ## Apps built by VARGERSOFT
 
+- [Stockflix](https://stockflix.app): Cloud inventory and point of sale for small shops: add your products, sell in two taps and see what is running low. In English and Spanish.
 - [DERATE](https://www.derate.app): Photograph a truck dashboard or scanner and get the fault code cause, urgency and estimated cost.
 - [Paternoster](https://praypaternoster.com): Pray and listen to the Our Father in five languages, with words that light up as they are spoken.
 - [Fresh or Toss](https://freshortoss.app): Search any of 695 foods and see how long it lasts in the fridge, freezer or pantry, with a reminder before it runs out.
@@ -59,7 +60,7 @@ Prices in USD. AI agents are set up in 7 business days and billed month to month
 ## Company
 
 - [AI Voice Receptionist and AI Agents for Business](https://www.vargersoft.com/): AI voice receptionist that answers your calls 24/7 in English and Spanish, plus AI agents and AI-ready websites. VARGERSOFT builds bilingual AI agents, apps and AI-ready websites for small and mid-size businesses across the United States. Fixed prices, setup in 7 business days.
-- [Apps Built by VARGERSOFT](https://www.vargersoft.com/apps/): Eight apps designed, built and run by VARGERSOFT: DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee and BajaBill.
+- [Apps Built by VARGERSOFT](https://www.vargersoft.com/apps/): Nine apps designed, built and run by VARGERSOFT: Stockflix, DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee and BajaBill.
 - [Our Work: App Design, Mascots, Paywalls and Screens](https://www.vargersoft.com/work/): Real art and product from apps VARGERSOFT designed and built: mascots, app screens, store pages, paywalls and full-screen illustration.
 - [Templates and Kits: Excel, Google Sheets and Notion](https://www.vargersoft.com/downloads/): Operations templates for inventory, quality, cash flow, point of sale and fleet maintenance, plus AI kits launching soon.
 - [AI Agents by Industry](https://www.vargersoft.com/industries/): How AI voice receptionists and AI agents fit construction, roofing, manufacturing, oil and gas, repair shops, clinics, contractors, law firms, retail and distribution, with the agents we recommend for each.
