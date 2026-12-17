@@ -31,6 +31,9 @@ Calendar connection and call-transfer rules.
 
 Monthly review of call summaries and script adjustments.
 
+Q: Is an AI voice receptionist the same as an AI answering service?
+A: It does more. An AI answering service mainly answers and takes messages. An AI voice receptionist answers every call 24/7 in English or Spanish, books appointments on your calendar, answers common questions, transfers to a person when needed and emails you a summary of each call.
+
 Q: Will callers know they are talking to an AI?
 A: Yes. The agent says it is a virtual assistant at the start of the call. It sounds natural, but we do not present it as a person.
 
@@ -541,7 +544,7 @@ If most of your calls are emergencies, complaints or long negotiations, a person
 
 ---
 
-# How to answer business calls in English and Spanish without hiring
+# Bilingual answering service: how to answer business calls in English and Spanish
 
 URL: https://www.vargersoft.com/resources/answer-business-calls-in-english-and-spanish/
 
