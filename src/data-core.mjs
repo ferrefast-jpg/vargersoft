@@ -6,7 +6,7 @@ export const site = {
   email: 'sales@vargersoft.com',
   place: 'Conroe, Texas',
   tagline: ['Smart software. Real business.', 'Software inteligente. Negocio real.'],
-  updated: '2026-12-15',
+  updated: '2026-12-16',
 };
 
 export const nav = [
@@ -79,6 +79,7 @@ export const services = [
     setup: 1950, monthly: 349,
     priceNote: ['500 minutes included · $0.35 per extra minute', '500 minutos incluidos · $0.35 por minuto extra'],
     faq: [
+      [['Is an AI voice receptionist the same as an AI answering service?', '¿Una recepcionista de IA con voz es lo mismo que un servicio de contestación con IA?'], ['It does more. An AI answering service mainly answers and takes messages. An AI voice receptionist answers every call 24/7 in English or Spanish, books appointments on your calendar, answers common questions, transfers to a person when needed and emails you a summary of each call.', 'Hace más. Un servicio de contestación con IA sobre todo contesta y toma recados. Una recepcionista de IA con voz contesta cada llamada 24/7 en inglés o español, agenda citas en tu calendario, responde preguntas frecuentes, transfiere a una persona cuando hace falta y te manda por correo un resumen de cada llamada.']],
       [['Will callers know they are talking to an AI?', '¿El cliente sabrá que habla con una IA?'], ['Yes. The agent says it is a virtual assistant at the start of the call. It sounds natural, but we do not present it as a person.', 'Sí. El agente dice al inicio que es un asistente virtual. Suena natural, pero no lo presentamos como una persona.']],
       [['Can I keep my current phone number?', '¿Puedo conservar mi número actual?'], ['Yes. You forward your number to the agent, either always or only when you do not pick up.', 'Sí. Desvías tu número al agente, siempre o solo cuando no contestas.']],
       [['What happens when the agent cannot answer a question?', '¿Qué pasa si el agente no sabe la respuesta?'], ['It takes the message, tells the caller when to expect a call back and emails you the details. It does not make up an answer.', 'Toma el recado, le dice al cliente cuándo le regresarán la llamada y te manda los datos por correo. No inventa respuestas.']],
