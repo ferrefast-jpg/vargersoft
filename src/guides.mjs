@@ -192,7 +192,42 @@ export const guides = [
       { h: ['When it is not the right choice', '¿Cuándo no es la mejor opción?'], p: [['If most of your calls are emergencies, complaints or long negotiations, a person should answer first. Use the AI for the routine calls around them, and have it transfer the rest to your team.', 'Si la mayoría de tus llamadas son emergencias, quejas o negociaciones largas, primero debe contestar una persona. Usa la IA para las llamadas de rutina y que transfiera el resto a tu equipo.']] },
     ],
     related: ['ai-receptionist', 'appointment-agent'],
-    more: ['what-is-an-ai-voice-receptionist', 'ai-receptionist-cost-small-business', 'virtual-receptionist-vs-ai-receptionist', 'ai-receptionist-vs-answering-service-vs-hiring'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-receptionist-cost-small-business', 'ai-phone-answering-system', 'ai-receptionist-vs-answering-service-vs-hiring'],
+  },
+  {
+    slug: 'ai-phone-answering-system', icon: 'phone',
+    title: ['AI phone answering system vs. auto-attendant: what is the difference?', 'Sistema de contestación telefónica con IA vs. conmutador automático: ¿cuál es la diferencia?'],
+    desc: ['An AI phone answering system talks with callers in normal words; an auto-attendant (IVR) only plays a menu of buttons. How each works and when to upgrade.', 'Un sistema de contestación telefónica con IA conversa con quien llama; un conmutador automático (IVR) solo reproduce un menú de opciones. Diferencias y cuándo cambiar.'],
+    answer: ['An AI phone answering system is a voice agent that answers your business line, understands what the caller says in normal words and resolves the call: it answers questions with information you approved, books appointments, takes messages and transfers to a person when needed. An auto-attendant, also called an IVR or phone menu, only plays a recording ("press 1 for sales") and sends the call to an extension or voicemail. The auto-attendant routes calls; the AI receptionist handles them.', 'Un sistema de contestación telefónica con IA es un agente de voz que contesta la línea de tu negocio, entiende lo que dice la persona con sus propias palabras y resuelve la llamada: responde preguntas con la información que aprobaste, agenda citas, toma recados y transfiere a una persona cuando hace falta. Un conmutador automático, también llamado IVR o menú telefónico, solo reproduce una grabación ("oprima 1 para ventas") y manda la llamada a una extensión o al buzón. El conmutador canaliza llamadas; la recepcionista de IA con voz las atiende.'],
+    table: {
+      head: [['', ''], ['AI phone answering system', 'Contestación con IA'], ['Auto-attendant (IVR)', 'Conmutador automático (IVR)']],
+      rows: [
+        [['How the caller speaks', 'Cómo habla quien llama'], ['In normal words, in English or Spanish', 'Con sus propias palabras, en inglés o en español'], ['Presses buttons or says a short command', 'Oprime botones o dice una orden corta']],
+        [['Answers questions', 'Responde preguntas'], ['Yes, with information you approved', 'Sí, con la información que aprobaste'], ['Only what is in the recording', 'Solo lo que dice la grabación']],
+        [['Books appointments', 'Agenda citas'], ['Yes, on your calendar', 'Sí, en tu calendario'], ['No', 'No']],
+        [['When nobody is free', 'Cuando nadie está libre'], ['It still resolves or takes the message', 'Igual resuelve o toma el recado'], ['The call goes to voicemail', 'La llamada se va al buzón']],
+        [['What you receive', 'Qué recibes tú'], ['A written summary of every call', 'Un resumen escrito de cada llamada'], ['Voicemails, if callers leave one', 'Mensajes de voz, si la persona deja uno']],
+      ],
+    },
+    sections: [
+      { h: ['How does an AI phone answering system work?', '¿Cómo funciona un sistema de contestación con IA?'], list: [
+        ['Your calls are forwarded to the AI from the number your customers already know.', 'Tus llamadas se desvían a la IA desde el número que tus clientes ya conocen.'],
+        ['It greets with your business name and asks how it can help, without a menu.', 'Saluda con el nombre de tu negocio y pregunta en qué puede ayudar, sin menú.'],
+        ['It understands the request, answers, books or takes the message, following your rules.', 'Entiende lo que piden, responde, agenda o toma el recado, según tus reglas.'],
+        ['Urgent or sensitive calls go to a person right away.', 'Las llamadas urgentes o delicadas pasan de inmediato a una persona.'],
+        ['You get a summary by email of who called and what was agreed.', 'Recibes un resumen por correo de quién llamó y en qué quedaron.'],
+      ] },
+      { h: ['When an auto-attendant is enough', '¿Cuándo basta con un conmutador automático?'], p: [['If you have several departments with people free to pick up, and callers only need to reach the right one, a simple menu can be enough. The problem starts when the extension does not answer: the caller hears voicemail, and many hang up and call someone else.', 'Si tienes varios departamentos con personas libres para contestar, y quien llama solo necesita llegar al correcto, un menú simple puede bastar. El problema empieza cuando la extensión no contesta: la persona escucha el buzón, y muchas cuelgan y llaman a otro negocio.']] },
+      { h: ['Signs it is time to upgrade to AI', 'Señales de que conviene pasar a la IA'], list: [
+        ['Callers press zero or hang up during the menu.', 'Quienes llaman oprimen cero o cuelgan durante el menú.'],
+        ['Most calls are the same questions: hours, prices, availability, appointments.', 'La mayoría de las llamadas son las mismas preguntas: horario, precios, disponibilidad, citas.'],
+        ['You get calls after hours, on weekends or several at once.', 'Recibes llamadas fuera de horario, en fin de semana o varias a la vez.'],
+        ['You serve customers in English and Spanish.', 'Atiendes clientes en inglés y en español.'],
+      ] },
+      { h: ['Can you keep both?', '¿Se pueden usar los dos?'], p: [['Yes. Some businesses keep the menu for internal extensions and let the AI voice receptionist answer the main line, or answer only when an extension does not pick up. The AI can also transfer the call to the same extensions the menu used.', 'Sí. Algunos negocios conservan el menú para las extensiones internas y dejan que la recepcionista de IA con voz conteste la línea principal, o solo cuando una extensión no contesta. La IA también puede transferir la llamada a las mismas extensiones que usaba el menú.']] },
+    ],
+    related: ['ai-receptionist', 'appointment-agent'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'virtual-receptionist-vs-ai-receptionist', 'answer-business-calls-in-english-and-spanish'],
   },
   {
     slug: 'answer-business-calls-in-english-and-spanish', icon: 'globe',
