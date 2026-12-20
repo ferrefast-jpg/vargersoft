@@ -8,6 +8,12 @@ export const apps = [
     who: ['Small shops, boutiques, hardware and convenience stores', 'Tiendas, boutiques, ferreterías y abarrotes'],
   },
   {
+    slug: 'myestimado', name: 'MyEstimado', icon: 'myestimado-icon.webp', thumb: 'myestimado-thumb.webp',
+    site: 'https://myestimado.com', status: 'web',
+    desc: ['Estimates and invoices for the trades: describe the job, AI writes the lines, and you send it by text, WhatsApp, email or PDF. In English and Spanish.', 'Cotizaciones y facturas para oficios: describes el trabajo, la IA escribe los renglones y lo envías por mensaje, WhatsApp, correo o PDF. En inglés y español.'],
+    who: ['Plumbers, roofers, landscapers, HVAC techs and other contractors', 'Plomeros, techeros, jardineros, técnicos de HVAC y otros contratistas'],
+  },
+  {
     slug: 'derate', name: 'DERATE', icon: 'derate-icon.webp', thumb: 'derate-thumb.webp',
     site: 'https://www.derate.app', appstore: 'https://apps.apple.com/app/id6804848638',
     status: 'appstore',

@@ -387,7 +387,7 @@ ${s.slug === 'ai-receptionist' ? spotlight(c, false) + installGuide(c) : ''}
 function pageApps(c) {
   const { t, L } = c;
   const title = t(['Apps Built by VARGERSOFT', 'Apps Hechas por VARGERSOFT']);
-  const desc = t(['Nine apps designed, built and run by VARGERSOFT: Stockflix, DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee and BajaBill.', 'Nueve apps diseñadas, construidas y operadas por VARGERSOFT: Stockflix, DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee y BajaBill.']);
+  const desc = t(['Ten apps built and run by VARGERSOFT: Stockflix, MyEstimado, DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee and BajaBill.', 'Diez apps hechas por VARGERSOFT: Stockflix, MyEstimado, DERATE, Paternoster, Fresh or Toss, CaseAlerta, Recalert, SignatureForever, Scorlee y BajaBill.']);
   const cr = crumbs([['Apps', L('/apps/')]], c);
   const body = `<section class="sec page-head"><div class="wrap">${cr.html}${head(c, t(home.appsEyebrow), t(['Apps built by VARGERSOFT', 'Apps hechas por VARGERSOFT']), t(home.appsText))}${dock(c)}</div></section>
 <section class="sec"><div class="wrap"><div class="grid g3 apps-grid">${apps.map(a => appCard(a, c)).join('')}</div></div></section>
