@@ -7,7 +7,7 @@ Prices in USD. AI agents are set up in 7 business days and billed month to month
 ## AI agents and services
 
 - [AI Agents for Small and Mid-Size Businesses](https://www.vargersoft.com/ai/): Eight AI services that answer calls and chats, book appointments, send quotes, follow up and make your business readable to AI. English and Spanish. Prices on the page.
-- [AI Voice Receptionist Agent That Answers Calls 24/7](https://www.vargersoft.com/ai/ai-receptionist/): AI voice receptionist agent with a natural voice that answers every call in English or Spanish, books appointments and takes messages. $1,950 setup + $349/month.
+- [AI Voice Receptionist Agent: AI Phone Answering 24/7](https://www.vargersoft.com/ai/ai-receptionist/): AI voice receptionist and AI phone receptionist: answers every call 24/7 in English or Spanish, books appointments, takes messages. $1,950 setup + $349/month.
 - [Website AI Assistant and Chatbot](https://www.vargersoft.com/ai/website-assistant/): An AI chat assistant for your website that answers questions, captures leads and books appointments in English and Spanish. $850 setup + $179/month.
 - [AI Appointment Scheduling Agent](https://www.vargersoft.com/ai/appointment-agent/): An AI agent that books, confirms and reschedules appointments by phone and text in English and Spanish. $1,450 setup + $249/month.
 - [AI Quote and Lead Follow-up Agent](https://www.vargersoft.com/ai/quote-follow-up-agent/): An AI agent that answers SMS and WhatsApp, sends quotes and follows up with every lead in English and Spanish. $2,450 setup + $399/month.
