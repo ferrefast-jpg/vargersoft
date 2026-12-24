@@ -544,6 +544,54 @@ If most of your calls are emergencies, complaints or long negotiations, a person
 
 ---
 
+# AI receptionist for law firms: how AI legal intake and answering works
+
+URL: https://www.vargersoft.com/resources/ai-receptionist-for-law-firms/
+
+An AI receptionist for law firms is an AI voice receptionist that answers the firm's phone on the first ring, 24/7, in English or Spanish. It asks the intake questions you set for each practice area, takes the caller's contact details, books the consultation on your calendar, routes existing clients to the right person and emails the firm a summary of every call. It never gives legal advice: legal questions go to your attorneys. It works as an AI answering service for law firms that also handles intake. The VARGERSOFT AI Voice Receptionist costs $1,950 to set up and $349 a month with 500 minutes included.
+
+Why law firms lose consultations on the phone
+
+A person looking for a lawyer calls several firms in a row. The first one that answers, in their language, usually gets the consultation. If the call goes to voicemail at night or while the team is in court, that caller often books with the next firm.
+
+How does an AI receptionist for lawyers handle a call?
+
+It answers on the first ring with the firm's name, in English or Spanish, depending on how the caller speaks.
+
+It tells new callers apart from existing clients and routes existing clients to the right person.
+
+For a new case, it asks the intake questions you set for that practice area and takes the contact details.
+
+It books the consultation on your calendar during the call.
+
+The firm receives a written summary of every call right away.
+
+Does it answer after hours and on weekends?
+
+Yes. It answers 24/7, including nights, weekends and holidays. After-hours callers get the same intake questions and can book a consultation, and the firm receives the summary right away.
+
+What it never does
+
+It never gives legal advice. Any legal question is passed to the firm's attorneys.
+
+It answers only with information you approved; what it cannot answer it transfers or passes to the firm in the summary.
+
+Calls you choose, such as urgent ones, go to a person right away.
+
+What to check before choosing an AI answering service for your firm
+
+Can you set different intake questions for each practice area?
+
+Does it book on your real calendar, or only take a message?
+
+Does it answer in Spanish as well as English on the same line?
+
+Which calls go to a person right away, and to which number?
+
+How many minutes are included, and what does each extra minute cost?
+
+---
+
 # AI phone answering system vs. auto-attendant: what is the difference?
 
 URL: https://www.vargersoft.com/resources/ai-phone-answering-system/
