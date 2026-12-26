@@ -5,7 +5,7 @@
 URL: https://www.vargersoft.com/ai/ai-receptionist/
 Price: Setup: $1,950 one time; Monthly service: $349 per month
 
-A phone line that always answers, in the language your caller speaks.
+An AI answering service and AI phone receptionist that always answers, in the language your caller speaks.
 
 A missed call is usually a customer who calls the next business on the list. Most small businesses miss calls at lunch, after hours and whenever the counter is busy. And when the caller speaks Spanish and nobody on shift does, the call ends in thirty seconds.
 
@@ -33,6 +33,12 @@ Monthly review of call summaries and script adjustments.
 
 Q: Is an AI voice receptionist the same as an AI answering service?
 A: It does more. An AI answering service mainly answers and takes messages. An AI voice receptionist answers every call 24/7 in English or Spanish, books appointments on your calendar, answers common questions, transfers to a person when needed and emails you a summary of each call.
+
+Q: How much does an AI answering service cost?
+A: With VARGERSOFT, the AI voice receptionist is $1,950 one-time setup plus $349 per month, with 500 minutes of calls included every month. Extra minutes are $0.35. That covers answering 24/7 in English or Spanish, booking appointments, taking messages, transfers and a summary of every call.
+
+Q: Does the AI answering service work after hours?
+A: Yes. It answers every call, day or night: at lunch, after hours and when the counter is busy. You can forward your number to it always, or only when you do not pick up.
 
 Q: Will callers know they are talking to an AI?
 A: Yes. The agent says it is a virtual assistant at the start of the call. It sounds natural, but we do not present it as a person.
