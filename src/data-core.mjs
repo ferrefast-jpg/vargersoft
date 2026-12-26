@@ -6,7 +6,7 @@ export const site = {
   email: 'sales@vargersoft.com',
   place: 'Conroe, Texas',
   tagline: ['Smart software. Real business.', 'Software inteligente. Negocio real.'],
-  updated: '2026-12-24',
+  updated: '2026-12-25',
 };
 
 export const nav = [
@@ -59,7 +59,7 @@ export const services = [
     short: ['Answers every call 24/7 in English or Spanish, books appointments and emails you a summary.', 'Contesta cada llamada 24/7 en inglés o español, agenda citas y te manda un resumen por correo.'],
     title: ['AI Voice Receptionist Agent: AI Phone Answering 24/7', 'Recepcionista de IA con Voz: Agente que Contesta Llamadas 24/7'],
     desc: ['AI voice receptionist and AI phone receptionist: answers every call 24/7 in English or Spanish, books appointments, takes messages. $1,950 setup + $349/month.', 'Recepcionista de IA con voz natural: un agente que contesta cada llamada en inglés o español, agenda citas y toma recados. $1,950 de instalación + $349 al mes.'],
-    lead: ['A phone line that always answers, in the language your caller speaks.', 'Una línea que siempre contesta, en el idioma de quien llama.'],
+    lead: ['An AI answering service and AI phone receptionist that always answers, in the language your caller speaks.', 'Un servicio de contestación con IA que siempre contesta, en el idioma de quien llama.'],
     problem: ['A missed call is usually a customer who calls the next business on the list. Most small businesses miss calls at lunch, after hours and whenever the counter is busy. And when the caller speaks Spanish and nobody on shift does, the call ends in thirty seconds.', 'Una llamada perdida casi siempre es un cliente que le marca al siguiente negocio de la lista. La mayoría de los negocios pierden llamadas a la hora de comer, fuera de horario y cuando el mostrador está lleno. Y si quien llama habla español y nadie en turno lo habla, la llamada dura treinta segundos.'],
     does: [
       ['Answers every call, day or night, with a natural human-sounding voice.', 'Contesta cada llamada, de día o de noche, con una voz natural.'],
@@ -80,6 +80,8 @@ export const services = [
     priceNote: ['500 minutes included · $0.35 per extra minute', '500 minutos incluidos · $0.35 por minuto extra'],
     faq: [
       [['Is an AI voice receptionist the same as an AI answering service?', '¿Una recepcionista de IA con voz es lo mismo que un servicio de contestación con IA?'], ['It does more. An AI answering service mainly answers and takes messages. An AI voice receptionist answers every call 24/7 in English or Spanish, books appointments on your calendar, answers common questions, transfers to a person when needed and emails you a summary of each call.', 'Hace más. Un servicio de contestación con IA sobre todo contesta y toma recados. Una recepcionista de IA con voz contesta cada llamada 24/7 en inglés o español, agenda citas en tu calendario, responde preguntas frecuentes, transfiere a una persona cuando hace falta y te manda por correo un resumen de cada llamada.']],
+      [['How much does an AI answering service cost?', '¿Cuánto cuesta un servicio de contestación con IA?'], ['With VARGERSOFT, the AI voice receptionist is $1,950 one-time setup plus $349 per month, with 500 minutes of calls included every month. Extra minutes are $0.35. That covers answering 24/7 in English or Spanish, booking appointments, taking messages, transfers and a summary of every call.', 'Con VARGERSOFT, la recepcionista de IA con voz cuesta $1,950 de instalación más $349 al mes, con 500 minutos de llamadas incluidos cada mes. El minuto extra cuesta $0.35. Incluye contestar 24/7 en inglés o español, agendar citas, tomar recados, transferir y un resumen de cada llamada.']],
+      [['Does the AI answering service work after hours?', '¿El servicio de contestación con IA funciona fuera de horario?'], ['Yes. It answers every call, day or night: at lunch, after hours and when the counter is busy. You can forward your number to it always, or only when you do not pick up.', 'Sí. Contesta cada llamada, de día o de noche: a la hora de comer, fuera de horario y cuando el mostrador está lleno. Puedes desviarle tu número siempre, o solo cuando no contestas.']],
       [['Will callers know they are talking to an AI?', '¿El cliente sabrá que habla con una IA?'], ['Yes. The agent says it is a virtual assistant at the start of the call. It sounds natural, but we do not present it as a person.', 'Sí. El agente dice al inicio que es un asistente virtual. Suena natural, pero no lo presentamos como una persona.']],
       [['Can I keep my current phone number?', '¿Puedo conservar mi número actual?'], ['Yes. You forward your number to the agent, either always or only when you do not pick up.', 'Sí. Desvías tu número al agente, siempre o solo cuando no contestas.']],
       [['What happens when the agent cannot answer a question?', '¿Qué pasa si el agente no sabe la respuesta?'], ['It takes the message, tells the caller when to expect a call back and emails you the details. It does not make up an answer.', 'Toma el recado, le dice al cliente cuándo le regresarán la llamada y te manda los datos por correo. No inventa respuestas.']],
