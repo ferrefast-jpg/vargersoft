@@ -54,7 +54,7 @@ export const guides = [
   {
     slug: 'ai-receptionist-cost-small-business', icon: 'tag',
     title: ['How much does an AI receptionist cost? 2026 pricing for small business', '¿Cuánto cuesta una recepcionista IA? Precios 2026 para negocios pequeños'],
-    desc: ['AI receptionist cost explained: one-time setup, monthly fee and call minutes, with VARGERSOFT prices and the questions to ask any provider before you sign.', 'Cuánto cuesta una recepcionista IA: instalación, mensualidad y minutos, con los precios de VARGERSOFT y las preguntas clave para cualquier proveedor.'],
+    desc: ['AI receptionist pricing and cost explained: one-time setup, monthly fee and call minutes, with VARGERSOFT prices and what to ask any provider before you sign.', 'Cuánto cuesta una recepcionista IA: instalación, mensualidad y minutos, con los precios de VARGERSOFT y las preguntas clave para cualquier proveedor.'],
     answer: ['An AI receptionist is usually paid in two parts: a one-time setup fee and a monthly fee that includes a block of call minutes. At VARGERSOFT the AI Voice Receptionist costs $1,950 to set up and $349 a month with 500 minutes included, and $0.35 for each extra minute.', 'Una recepcionista con IA normalmente se paga en dos partes: un pago único de instalación y una mensualidad que incluye un bloque de minutos. En VARGERSOFT la Recepcionista de IA con Voz cuesta $1,950 de instalación y $349 al mes con 500 minutos incluidos, y $0.35 por cada minuto extra.'],
     sections: [
       { h: ['What the setup fee pays for', 'Qué cubre la instalación'], p: [['Setup is the work of making the agent yours: writing the script around your services and prices, choosing the voice, connecting your calendar, setting the rules for when a call goes to a person, and testing it with real scenarios in both languages.', 'La instalación es el trabajo de hacer tuyo al agente: escribir el guion con tus servicios y precios, elegir la voz, conectar tu calendario, definir cuándo una llamada pasa a una persona y probarlo con casos reales en ambos idiomas.']] },
@@ -68,8 +68,23 @@ export const guides = [
         ['Can it transfer to a person, and can I keep my number?', '¿Puede transferir a una persona, y puedo conservar mi número?'],
       ] },
     ],
+    table: {
+      head: [['VARGERSOFT AI Voice Receptionist pricing', 'Precios de la Recepcionista de IA con Voz de VARGERSOFT'], ['Price', 'Precio']],
+      rows: [
+        [['One-time setup', 'Instalación (pago único)'], ['$1,950', '$1,950']],
+        [['Monthly fee', 'Mensualidad'], ['$349 a month', '$349 al mes']],
+        [['Minutes included', 'Minutos incluidos'], ['500 a month', '500 al mes']],
+        [['Extra minutes', 'Minutos extra'], ['$0.35 per minute', '$0.35 por minuto']],
+      ],
+    },
     related: ['ai-receptionist', 'appointment-agent'],
     more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'ai-receptionist-vs-answering-service-vs-hiring', 'what-can-an-ai-receptionist-do'],
+    faq: [
+      [['How much does an AI receptionist cost per month?', '¿Cuánto cuesta al mes una recepcionista IA?'], ['At VARGERSOFT the monthly fee is $349 with 500 call minutes included. Each extra minute costs $0.35. There is also a one-time setup fee of $1,950.', 'En VARGERSOFT la mensualidad es de $349 con 500 minutos de llamada incluidos. Cada minuto extra cuesta $0.35. Además hay un pago único de instalación de $1,950.']],
+      [['How is AI receptionist pricing usually structured?', '¿Cómo se suelen cobrar las recepcionistas IA?'], ['Most AI receptionist pricing has a setup part and a monthly part. The monthly part includes a block of call minutes, and minutes over that block are charged one by one. Compare providers on all three numbers, not only the monthly fee.', 'La mayoría cobra una parte de instalación y una parte mensual. La mensualidad incluye un bloque de minutos de llamada, y los minutos que pasan ese bloque se cobran uno por uno. Compara proveedores con los tres números, no solo con la mensualidad.']],
+      [['What if my business uses more than 500 minutes?', '¿Qué pasa si mi negocio usa más de 500 minutos?'], ['The service keeps answering. The minutes over 500 are charged at $0.35 each. For example, 600 minutes in a month means 100 extra minutes, or $35 on top of the $349 monthly fee.', 'El servicio sigue contestando. Los minutos arriba de 500 se cobran a $0.35 cada uno. Por ejemplo, 600 minutos en un mes son 100 minutos extra, o sea $35 además de la mensualidad de $349.']],
+      [['Is the AI receptionist cost the same in every state?', '¿El costo es el mismo en todos los estados?'], ['Yes. The AI Voice Receptionist lives on your phone line, so the price is the same for a business anywhere in the United States, in English and Spanish.', 'Sí. La Recepcionista de IA con Voz vive en tu línea telefónica, así que el precio es el mismo para un negocio en cualquier parte de Estados Unidos, en inglés y en español.']],
+    ],
   },
   {
     slug: 'ai-receptionist-vs-answering-service-vs-hiring', icon: 'scale',
