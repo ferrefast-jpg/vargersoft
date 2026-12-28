@@ -130,7 +130,7 @@ export const guides = [
       { h: ['AI receptionist, voicemail or phone menu?', '¿Recepcionista IA, buzón de voz o menú telefónico?'], p: [['Voicemail and phone menus wait for the caller to do the work. An AI receptionist holds a conversation, solves the routine request on the spot and hands you the rest already organized.', 'El buzón de voz y el menú telefónico esperan a que el cliente haga el trabajo. Una recepcionista IA sostiene una conversación, resuelve en ese momento la petición de rutina y te entrega el resto ya organizado.']] },
     ],
     related: ['ai-receptionist', 'appointment-agent'],
-    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'ai-receptionist-cost-small-business', 'answer-business-calls-in-english-and-spanish'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'ai-receptionist-cost-small-business', 'ai-voicemail-assistant'],
   },
   {
     slug: 'virtual-receptionist-vs-ai-receptionist', icon: 'scale',
@@ -284,7 +284,47 @@ export const guides = [
       { h: ['Can you keep both?', '¿Se pueden usar los dos?'], p: [['Yes. Some businesses keep the menu for internal extensions and let the AI voice receptionist answer the main line, or answer only when an extension does not pick up. The AI can also transfer the call to the same extensions the menu used.', 'Sí. Algunos negocios conservan el menú para las extensiones internas y dejan que la recepcionista de IA con voz conteste la línea principal, o solo cuando una extensión no contesta. La IA también puede transferir la llamada a las mismas extensiones que usaba el menú.']] },
     ],
     related: ['ai-receptionist', 'appointment-agent'],
-    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'virtual-receptionist-vs-ai-receptionist', 'answer-business-calls-in-english-and-spanish'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'ai-voicemail-assistant', 'answer-business-calls-in-english-and-spanish'],
+  },
+  {
+    slug: 'ai-voicemail-assistant', icon: 'phone',
+    title: ['AI voicemail assistant vs. AI receptionist: is an AI answering machine enough?', 'Contestadora con IA y buzón de voz con IA vs. recepcionista de IA con voz: ¿cuál conviene?'],
+    desc: ['AI voicemail assistant or AI answering machine: it takes a message. An AI voice receptionist answers, books and resolves the call. Differences and when to switch.', 'Una contestadora con IA o buzón de voz con IA toma el recado; una recepcionista de IA con voz contesta, agenda y resuelve la llamada. Diferencias y cuándo cambiar.'],
+    answer: ['An AI voicemail assistant, also called an AI answering machine or AI voicemail receptionist, picks up when you cannot, asks who is calling and why, and sends you the message as text. An AI voice receptionist goes further: it holds the conversation, answers questions with information you approved, books the appointment on your calendar, transfers urgent calls to a person and emails you a summary of every call, in English or Spanish, 24/7. The voicemail assistant takes the message; the AI receptionist resolves the call so you do not have to call back.', 'Una contestadora con IA, también llamada buzón de voz con IA o asistente de buzón de voz, contesta cuando tú no puedes, pregunta quién llama y para qué, y te manda el recado por escrito. Una recepcionista de IA con voz va más allá: sostiene la conversación, responde preguntas con la información que aprobaste, agenda la cita en tu calendario, transfiere las llamadas urgentes a una persona y te manda por correo un resumen de cada llamada, en inglés o en español, 24/7. La contestadora con IA toma el recado; la recepcionista de IA con voz resuelve la llamada para que no tengas que devolverla.'],
+    table: {
+      head: [['', ''], ['Traditional voicemail', 'Buzón de voz tradicional'], ['AI voicemail assistant', 'Contestadora con IA'], ['AI voice receptionist', 'Recepcionista de IA con voz']],
+      rows: [
+        [['What the caller hears', 'Qué escucha quien llama'], ['A recording and a beep', 'Una grabación y un tono'], ['A voice that asks for the message', 'Una voz que pide el recado'], ['A voice that asks how it can help', 'Una voz que pregunta en qué puede ayudar']],
+        [['Answers questions', 'Responde preguntas'], ['No', 'No'], ['Few or none', 'Pocas o ninguna'], ['Yes, with information you approved', 'Sí, con la información que aprobaste']],
+        [['Books appointments', 'Agenda citas'], ['No', 'No'], ['No, you call back', 'No, tú devuelves la llamada'], ['Yes, during the call', 'Sí, durante la llamada']],
+        [['Urgent calls', 'Llamadas urgentes'], ['Wait in the inbox', 'Esperan en el buzón'], ['Wait in the inbox', 'Esperan en el buzón'], ['Transferred to a person', 'Se transfieren a una persona']],
+        [['English and Spanish', 'Inglés y español'], ['Only what you recorded', 'Solo lo que grabaste'], ['Depends on the tool', 'Depende de la herramienta'], ['On every call', 'En cada llamada']],
+        [['What you receive', 'Qué recibes tú'], ['An audio, if they leave one', 'Un audio, si dejan uno'], ['A text of the message', 'El recado por escrito'], ['A written summary of every call', 'Un resumen escrito de cada llamada']],
+      ],
+    },
+    sections: [
+      { h: ['Why voicemail loses customers', '¿Por qué el buzón de voz pierde clientes?'], p: [['Many callers hang up when they hear voicemail and call the next business. Even when they leave a message, you still have to call back, and by then they may have booked with someone else. A message is a promise of work; a booked appointment is the work done.', 'Muchas personas cuelgan al escuchar el buzón y llaman al siguiente negocio. Aunque dejen recado, todavía tienes que devolver la llamada, y para entonces quizá ya agendaron con otro. Un recado es trabajo pendiente; una cita agendada es trabajo hecho.']] },
+      { h: ['When an AI voicemail assistant is enough', '¿Cuándo basta con una contestadora con IA?'], list: [
+        ['You get few calls and almost all of them can wait for a callback.', 'Recibes pocas llamadas y casi todas pueden esperar a que las devuelvas.'],
+        ['Callers rarely need an answer or an appointment during the call.', 'Quien llama casi nunca necesita una respuesta o una cita durante la llamada.'],
+        ['You always have time to call back the same day.', 'Siempre tienes tiempo de devolver la llamada el mismo día.'],
+      ] },
+      { h: ['Signs it is time for an AI voice receptionist', 'Señales de que conviene una recepcionista de IA con voz'], list: [
+        ['You spend hours returning calls that only asked for hours, prices or availability.', 'Pasas horas devolviendo llamadas que solo preguntaban horario, precios o disponibilidad.'],
+        ['Customers book with whoever answers first.', 'Los clientes agendan con quien contesta primero.'],
+        ['You get calls at night, on weekends or several at once.', 'Recibes llamadas de noche, en fin de semana o varias a la vez.'],
+        ['You serve customers in English and Spanish.', 'Atiendes clientes en inglés y en español.'],
+      ] },
+      { h: ['How to switch without changing your number', '¿Cómo cambiar sin cambiar tu número?'], p: [['Your calls are forwarded from the number your customers already know. You choose when the AI voice receptionist answers: every call, only after hours, or only when nobody picks up, the same moment voicemail would start.', 'Tus llamadas se desvían desde el número que tus clientes ya conocen. Tú eliges cuándo contesta la recepcionista de IA con voz: todas las llamadas, solo fuera de horario o solo cuando nadie levanta el teléfono, justo cuando empezaría el buzón de voz.']] },
+    ],
+    faq: [
+      [['What is an AI voicemail assistant?', '¿Qué es una contestadora con IA?'], ['It is a voice tool that answers when you cannot pick up, asks for the caller\'s name and reason, and sends you the message as text instead of an audio file.', 'Es una herramienta de voz que contesta cuando no puedes levantar el teléfono, pide el nombre y el motivo de quien llama y te manda el recado por escrito en lugar de un audio.']],
+      [['Is an AI answering machine the same as an AI receptionist?', '¿Una contestadora con IA es lo mismo que una recepcionista de IA?'], ['No. An AI answering machine takes a message. An AI voice receptionist answers the caller\'s questions with information you approved, books the appointment, transfers urgent calls and sends you a summary, so most calls do not need a callback.', 'No. Una contestadora con IA toma el recado. Una recepcionista de IA con voz responde las preguntas con la información que aprobaste, agenda la cita, transfiere las llamadas urgentes y te manda un resumen, así que la mayoría de las llamadas no necesitan que las devuelvas.']],
+      [['Can the AI voice receptionist answer only when I miss the call?', '¿La recepcionista de IA con voz puede contestar solo cuando no alcanzo la llamada?'], ['Yes. You can set it to answer every call, only after hours, or only when nobody picks up, so it takes the place of your voicemail.', 'Sí. Puedes ponerla a contestar todas las llamadas, solo fuera de horario o solo cuando nadie contesta, así toma el lugar de tu buzón de voz.']],
+      [['How much does the VARGERSOFT AI Voice Receptionist cost?', '¿Cuánto cuesta la Recepcionista de IA con Voz de VARGERSOFT?'], ['$1,950 one-time setup and $349 a month with 500 call minutes included. Each extra minute costs $0.35.', '$1,950 de instalación única y $349 al mes con 500 minutos de llamada incluidos. Cada minuto extra cuesta $0.35.']],
+    ],
+    related: ['ai-receptionist', 'appointment-agent'],
+    more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'ai-phone-answering-system', 'ai-receptionist-cost-small-business'],
   },
   {
     slug: 'answer-business-calls-in-english-and-spanish', icon: 'globe',
