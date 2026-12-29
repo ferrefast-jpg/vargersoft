@@ -134,8 +134,8 @@ export const guides = [
   },
   {
     slug: 'virtual-receptionist-vs-ai-receptionist', icon: 'scale',
-    title: ['Virtual receptionist vs. AI receptionist: what is the difference?', 'Recepcionista virtual con IA: ¿qué es y en qué se diferencia de una virtual humana?'],
-    desc: ['A virtual receptionist is a person who answers remotely; an AI phone receptionist is a voice agent that answers every call itself. Hours, languages and when each fits.', 'Una recepcionista virtual con IA es un agente de voz que contesta cada llamada; una virtual humana es una persona a distancia. Horario, idiomas y cuándo conviene cada una.'],
+    title: ['AI receptionist vs. virtual receptionist: what is the difference?', 'Recepcionista virtual con IA: ¿qué es y en qué se diferencia de una virtual humana?'],
+    desc: ['AI receptionist vs. virtual receptionist: a virtual receptionist is a remote person; an AI receptionist is a voice agent that answers every call, 24/7.', 'Una recepcionista virtual con IA es un agente de voz que contesta cada llamada; una virtual humana es una persona a distancia. Horario, idiomas y cuándo conviene cada una.'],
     answer: ['A virtual receptionist is a real person who answers your calls from a remote office, usually shared with other businesses. An AI receptionist, also called a virtual receptionist with AI or an AI phone receptionist, is a voice agent that answers every call itself, at any hour, with your approved information. The AI handles routine calls at once and in English or Spanish; a human virtual receptionist is better when most calls need human judgment.', 'Una recepcionista virtual con IA es un agente de voz con inteligencia artificial que contesta cada llamada de tu negocio por sí mismo, a cualquier hora, con tu información aprobada. Una recepcionista virtual humana es una persona que contesta tus llamadas desde una oficina remota, casi siempre compartida con otros negocios. La IA resuelve al momento las llamadas de rutina, en inglés o en español; la persona conviene cuando la mayoría de las llamadas necesitan criterio humano.'],
     table: {
       head: [['', ''], ['AI receptionist', 'Recepcionista virtual con IA'], ['Human virtual receptionist', 'Recepcionista virtual humana']],
@@ -165,6 +165,12 @@ export const guides = [
       ] },
     ],
     related: ['ai-receptionist', 'appointment-agent'],
+    faq: [
+      [['What is the difference between an AI receptionist and a virtual receptionist?', '¿Cuál es la diferencia entre una recepcionista virtual con IA y una virtual humana?'], ['A virtual receptionist is a real person who answers your calls from a remote office, often shared with other businesses. An AI receptionist is a voice agent trained on your business that answers every call itself, at any hour, with your approved information.', 'Una recepcionista virtual humana es una persona que contesta tus llamadas desde una oficina remota, a menudo compartida con otros negocios. Una recepcionista virtual con IA es un agente de voz entrenado con tu negocio que contesta cada llamada por sí mismo, a cualquier hora, con tu información aprobada.']],
+      [['Can an AI receptionist answer several calls at once?', '¿Una recepcionista con IA puede contestar varias llamadas a la vez?'], ['Yes. An AI receptionist answers several calls at the same time, every hour of every day. With a human virtual receptionist, that depends on the plan and the staffing.', 'Sí. Una recepcionista con IA contesta varias llamadas al mismo tiempo, todas las horas, todos los días. Con una recepcionista virtual humana eso depende del plan y del personal.']],
+      [['Does an AI receptionist speak Spanish?', '¿Una recepcionista virtual con IA habla español?'], ['The VARGERSOFT AI Voice Receptionist answers in English and Spanish on every call. With a human virtual receptionist, the language depends on who is on shift.', 'La Recepcionista de IA con Voz de VARGERSOFT contesta en inglés y en español en cada llamada. Con una recepcionista virtual humana, el idioma depende de quién esté en turno.']],
+      [['What happens with sensitive or unusual calls?', '¿Qué pasa con las llamadas delicadas o inusuales?'], ['The AI receptionist transfers them to a person on your team. Many businesses use both: the AI takes the routine calls and transfers the rest to their own staff.', 'La recepcionista con IA las transfiere a una persona de tu equipo. Muchos negocios usan las dos: la IA toma las llamadas de rutina y transfiere el resto a su propio personal.']],
+    ],
     more: ['what-is-an-ai-voice-receptionist', 'ai-phone-answering-service', 'ai-receptionist-vs-answering-service-vs-hiring', 'ai-receptionist-cost-small-business'],
   },
   {
