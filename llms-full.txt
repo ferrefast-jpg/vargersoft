@@ -478,7 +478,7 @@ Voicemail and phone menus wait for the caller to do the work. An AI receptionist
 
 ---
 
-# Virtual receptionist vs. AI receptionist: what is the difference?
+# AI receptionist vs. virtual receptionist: what is the difference?
 
 URL: https://www.vargersoft.com/resources/virtual-receptionist-vs-ai-receptionist/
 
@@ -511,6 +511,18 @@ Does it answer only with information I approved?
 Does it speak Spanish natively, at every hour?
 
 Can it transfer to my team, and do I get a summary of every call?
+
+Q: What is the difference between an AI receptionist and a virtual receptionist?
+A: A virtual receptionist is a real person who answers your calls from a remote office, often shared with other businesses. An AI receptionist is a voice agent trained on your business that answers every call itself, at any hour, with your approved information.
+
+Q: Can an AI receptionist answer several calls at once?
+A: Yes. An AI receptionist answers several calls at the same time, every hour of every day. With a human virtual receptionist, that depends on the plan and the staffing.
+
+Q: Does an AI receptionist speak Spanish?
+A: The VARGERSOFT AI Voice Receptionist answers in English and Spanish on every call. With a human virtual receptionist, the language depends on who is on shift.
+
+Q: What happens with sensitive or unusual calls?
+A: The AI receptionist transfers them to a person on your team. Many businesses use both: the AI takes the routine calls and transfers the rest to their own staff.
 
 ---
 
