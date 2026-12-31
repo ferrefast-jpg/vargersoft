@@ -31,6 +31,9 @@ Calendar connection and call-transfer rules.
 
 Monthly review of call summaries and script adjustments.
 
+Q: What is an AI receptionist service?
+A: An AI receptionist service is an AI voice agent that answers your business phone for you. With VARGERSOFT it answers every call 24/7 in English or Spanish, books, confirms and reschedules appointments, answers common questions with the prices you approve, transfers to a person when needed and emails you a summary of each call. You keep your number by forwarding it to the agent.
+
 Q: Is an AI voice receptionist the same as an AI answering service?
 A: It does more. An AI answering service mainly answers and takes messages. An AI voice receptionist answers every call 24/7 in English or Spanish, books appointments on your calendar, answers common questions, transfers to a person when needed and emails you a summary of each call.
 
