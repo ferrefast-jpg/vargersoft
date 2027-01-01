@@ -527,6 +527,9 @@ A: The VARGERSOFT AI Voice Receptionist answers in English and Spanish on every 
 Q: What happens with sensitive or unusual calls?
 A: The AI receptionist transfers them to a person on your team. Many businesses use both: the AI takes the routine calls and transfers the rest to their own staff.
 
+Q: Is an AI virtual receptionist a fit for a larger company with many calls?
+A: Yes. An AI virtual receptionist answers several calls at the same time, every hour of every day, in English or Spanish, so calls do not wait in line. It answers routine calls with your approved information, transfers sensitive or unusual calls to the right person on your team and sends a summary of every call.
+
 ---
 
 # AI answering service for small business: how AI phone answering works
