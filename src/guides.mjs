@@ -2,7 +2,7 @@
 export const guides = [
   {
     slug: 'what-is-an-ai-voice-receptionist', icon: 'phone',
-    title: ['What is an AI voice receptionist and how does it work?', '¿Qué es una recepcionista de IA con voz y cómo funciona?'],
+    title: ['What is an AI voice receptionist and how does it work?', 'Recepcionista IA con voz: qué es y cómo funciona'],
     desc: ['An AI voice receptionist is a voice agent that answers your business phone, talks like a person, books appointments and sends you a summary. How it works, what it costs and how to choose one.', 'Una recepcionista IA con voz es un agente que contesta el teléfono de tu negocio, habla como persona, agenda citas y te manda un resumen. Cómo funciona.'],
     answer: ['An AI voice receptionist is an AI agent that answers your business phone with a natural voice, 24 hours a day. It understands what the caller says, answers questions with your approved information, books appointments on your calendar, transfers to a person when needed and emails you a summary of every call. The VARGERSOFT AI Voice Receptionist works in English and Spanish and costs $1,950 to set up and $349 a month with 500 minutes included.', 'Una recepcionista de IA con voz es un agente de inteligencia artificial que contesta el teléfono de tu negocio con voz natural, las 24 horas. Entiende lo que dice quien llama, responde con tu información aprobada, agenda citas en tu calendario, transfiere a una persona cuando hace falta y te manda por correo un resumen de cada llamada. La Recepcionista de IA con Voz de VARGERSOFT funciona en inglés y español y cuesta $1,950 de instalación y $349 al mes con 500 minutos incluidos.'],
     sections: [
@@ -24,6 +24,13 @@ export const guides = [
     ],
     related: ['ai-receptionist', 'appointment-agent'],
     more: ['ai-phone-answering-service', 'what-can-an-ai-receptionist-do', 'ai-receptionist-cost-small-business', 'virtual-receptionist-vs-ai-receptionist'],
+
+    faq: [
+      [['What is an AI receptionist?', '¿Qué es una recepcionista IA?'], ['An AI receptionist is an AI agent that answers your business phone with a natural voice, 24 hours a day. It answers questions with your approved information, books appointments, transfers to a person when needed and emails you a summary of every call.', 'Una recepcionista IA es un agente de inteligencia artificial que contesta el teléfono de tu negocio con voz natural, las 24 horas. Responde con tu información aprobada, agenda citas, transfiere a una persona cuando hace falta y te manda por correo un resumen de cada llamada.']],
+      [['Does an AI receptionist speak Spanish?', '¿Una recepcionista IA habla español?'], ['The VARGERSOFT AI Voice Receptionist answers in English and Spanish, in the caller\'s language.', 'La Recepcionista de IA con Voz de VARGERSOFT contesta en inglés y en español, en el idioma de quien llama.']],
+      [['How much does an AI voice receptionist cost?', '¿Cuánto cuesta una recepcionista IA con voz?'], ['The VARGERSOFT AI Voice Receptionist costs $1,950 to set up and $349 a month with 500 minutes included. Each extra minute costs $0.35.', 'La Recepcionista de IA con Voz de VARGERSOFT cuesta $1,950 de instalación y $349 al mes con 500 minutos incluidos. Cada minuto extra cuesta $0.35.']],
+      [['Can an AI receptionist transfer a call to a person?', '¿Una recepcionista IA puede pasar la llamada a una persona?'], ['Yes. When a call needs a person, the agent transfers it, and you still get the summary of the call by email.', 'Sí. Cuando una llamada necesita a una persona, el agente la transfiere, y de todos modos recibes por correo el resumen de la llamada.']],
+    ],
   },
   {
     slug: 'website-ai-chatbot-cost', icon: 'chat',
